@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Gershwin Privacy Policy
 
-_Last updated: 22 November 2026_
+_Last updated: 12 December 2026_
 
 Gershwin is a music library application that runs entirely on your Mac. It has
 no accounts, no sign-in, and no servers operated by us. The application does not
@@ -93,6 +93,32 @@ until you turn it on in Playback ▸ Remote Control.
 - "Try Demo" in the Remote app shows a built-in sample library that lives entirely
   inside the app. It makes no network connection, does not ask for local network
   access and stores nothing.
+
+## Gershwin - Vinyl Collection
+
+Gershwin - Vinyl Collection is a separate app for iPhone and iPad that identifies
+and catalogs your vinyl records. It has no account and no sign-in.
+
+- Your photos of covers, labels and runouts, the text read from them, and the
+  records you save stay on your device. Text is read on the device with Apple's
+  frameworks; your photos are never uploaded.
+- To list the releases that fit your record, the app sends search queries to
+  **Discogs** (api.discogs.com): the catalog number, barcode, label, title and
+  names typed or read from your record. They contain nothing about you, and only
+  Discogs' open catalogue data is used: no pictures, prices or account data. Discogs
+  receives your device's IP address as part of any internet request. You can turn
+  Discogs off in Settings; the app then makes no internet requests of its own.
+- "Look up sold prices in your browser" opens a search page in your browser; the
+  app itself sends nothing.
+- If you turn on syncing, the app finds Gershwin on your Mac or Raspberry Pi over
+  your home network and exchanges your saved records with it and with your other
+  devices that sync with it. This stays on your network, over an encrypted
+  connection, after you pair with a six-digit code. iOS asks your permission for
+  local network access the first time.
+- On devices with Apple Intelligence, Apple's on-device model can sort text already
+  read from your photos. Nothing is sent off the device.
+- The camera is used only to photograph your records and scan barcodes. iOS asks
+  your permission the first time.
 
 ## Microphone
 
