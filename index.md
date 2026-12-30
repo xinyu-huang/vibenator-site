@@ -4,16 +4,19 @@ title: Gershwin
 
 # Gershwin
 
-A music library for your Mac. Gershwin scans the folders you choose, identifies
-each album against MusicBrainz and AcoustID, finds duplicates across formats and
-copies, and plays everything bit-perfect — to your Mac's output, a USB DAC, or a
-UPnP/DLNA renderer on your network.
+Your digital music and your vinyl records, in one library.
 
-**Gershwin Remote** is a separate free app for iPhone, iPad and Apple TV. It browses
-your library and controls playback on your Mac from anywhere in your home, and the
-music keeps playing on the Mac. It needs Gershwin 1.1 or later, works on your home
-network only, and uses no account and no cloud. Remote Control is off by default:
-turn it on in Playback ▸ Remote Control, then pair each device with a six-digit code.
+**[Gershwin Audiophile Player](https://apps.apple.com/app/id6817582485)** for Mac (free) reads the music folders you
+choose, identifies each album and adds cover art and details, keeps duplicates out of the way, and plays bit-perfect to
+your Mac's output, a USB DAC or a UPnP/DLNA streamer. It never changes your files.
+
+**[Gershwin Player Remote](https://apps.apple.com/app/id6833724003)** for iPhone, iPad and Apple TV (free) browses your
+library and controls playback on your Mac from anywhere in your home. The music keeps playing on the Mac.
+
+**[Gershwin - Vinyl Collection](https://apps.apple.com/app/id6840707283)** for iPhone and iPad identifies your records
+from your own photos and keeps your collection. Paired with Gershwin on your Mac, your records appear beside your albums.
+
+Remote control and record sync work on your home network only, with no account and no cloud.
 
 - [Support](support/)
 - [Privacy Policy](privacy/)
