@@ -5,11 +5,13 @@ permalink: /privacy/
 
 # Gershwin Privacy Policy
 
-_Last updated: 12 December 2026_
+_Last updated: 16 December 2026_
 
 Gershwin is a music library application that runs entirely on your Mac. It has
-no accounts, no sign-in, and no servers operated by us. The application does not
-collect, store, receive, or transmit any personal information about you. The
+no accounts and no sign-in. The one server we run, Gershwin Lookup (described
+below), answers questions about albums and keeps no log of who asks. The
+application does not collect, store, receive, or transmit any personal
+information about you. The
 only personal information we ever receive is what you choose to send us by email
 — see "Contacting support" below.
 
@@ -28,8 +30,15 @@ music files — such as track titles, album and artist names, durations, disc
 identifiers, and acoustic fingerprints computed from the audio — and never your
 name, email address, account identifiers, or the contents of your files.
 
-- **MusicBrainz** (musicbrainz.org) and the **Cover Art Archive**
-  (coverartarchive.org) — release, recording, and cover art lookups.
+- **Gershwin Lookup**, our own lookup service on **Cloudflare** (a workers.dev
+  address) — release, recording, and album-search lookups, answered from the
+  free monthly MusicBrainz and Discogs catalogue data (both CC0). The service
+  keeps no logs and stores nothing about who asks; Cloudflare handles your
+  IP address as part of any internet request. Gershwin also downloads, when a
+  new one is published, one file from it with the genre of each known album;
+  that request contains nothing about your music. MusicBrainz and Discogs themselves are not
+  contacted.
+- The **Cover Art Archive** (coverartarchive.org) — cover art lookups.
 - **AcoustID** (api.acoustid.org) — acoustic fingerprint lookups, used to
   identify tracks whose tags are missing or wrong. The fingerprint is a compact
   numeric summary of the audio; the audio itself is never sent.
@@ -102,12 +111,13 @@ and catalogs your vinyl records. It has no account and no sign-in.
 - Your photos of covers, labels and runouts, the text read from them, and the
   records you save stay on your device. Text is read on the device with Apple's
   frameworks; your photos are never uploaded.
-- To list the releases that fit your record, the app sends search queries to
-  **Discogs** (api.discogs.com): the catalog number, barcode, label, title and
-  names typed or read from your record. They contain nothing about you, and only
-  Discogs' open catalogue data is used: no pictures, prices or account data. Discogs
-  receives your device's IP address as part of any internet request. You can turn
-  Discogs off in Settings; the app then makes no internet requests of its own.
+- To list the releases that fit your record, the app sends search queries to its
+  own lookup service, which serves Discogs' free monthly catalogue data (CC0) and
+  runs on **Cloudflare** (a workers.dev address): the catalog number, barcode,
+  runout, title and names typed or read from your record, and the release you
+  pick. They contain nothing about you. The service keeps no logs and stores
+  nothing about who asks; Cloudflare handles your device's IP address as part of
+  any internet request. Discogs itself is not contacted.
 - "Look up sold prices in your browser" opens a search page in your browser; the
   app itself sends nothing.
 - If you turn on syncing, the app finds Gershwin on your Mac or Raspberry Pi over
